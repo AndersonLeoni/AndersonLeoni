@@ -1,40 +1,46 @@
-## Olá! Sou o Anderson Leoni 👋
-
-Sou **Senior Tech Lead** e **Lead Analyst**, focado em resolver problemas complexos e construir arquiteturas sustentáveis. 
-
-Acredito muito no poder da organização, tanto no código quanto na gestão. Meu dia a dia envolve liderança de times, uso de metodologias ágeis (como OKRs) e desenvolvimento de soluções robustas, principalmente no ecossistema **Java** e ambientes **Linux**. Também estudo espanhol para aprimorar a comunicação em ambientes corporativos internacionais.
-
-**Um pouco mais sobre mim:**
-A disciplina que aplico na tecnologia se reflete fora do escritório. Sou **triatleta** amador (nadar, pedalar e correr fazem parte da minha rotina), entusiasta da **fotografia** e dedico um bom tempo construindo e organizando minha própria biblioteca física.
-
----
-
-### 🛠️ Tecnologias e Ferramentas
-
-**Arquitetura & Desenvolvimento:**<br>
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
-
-**Sistemas & Infraestrutura:**<br>
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-
-**Dados & Gestão:**<br>
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-
----
-
-### 📊 GitHub Stats
-
 <div align="center">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=AndersonLeoni&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AndersonLeoni&layout=compact&theme=radical"/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img alt="Anderson Leoni — nome e foto feitos de quadradinhos de contribuição" src="assets/hero.svg" width="860">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/about.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/about-light.svg">
+  <img alt="Sobre mim em formato git log" src="assets/about.svg" width="860">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="Tecnologias e ferramentas" src="assets/stack.svg" width="860">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stats.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
+  <img alt="Números do GitHub" src="assets/stats.svg" width="860">
+</picture>
+
 </div>
 
----
+### Projetos em destaque
 
-### 📫 Como me encontrar
+- **[arsenal-de-skills-ia](https://github.com/AndersonLeoni/arsenal-de-skills-ia)** — curadoria de skills de IA para criar conteúdo: carrossel, vídeo, pôster, paper-cut e Instagram. Com crédito aos autores originais.
+- **[rotina](https://github.com/AndersonLeoni/rotina)** — app de rotina diária para caber treino, trabalho e faculdade na mesma semana.
+- **[swim-training-app](https://github.com/AndersonLeoni/swim-training-app)** — leitura de treino de natação na borda da piscina, com gamificação.
+- **[giro-alvinegro](https://github.com/AndersonLeoni/giro-alvinegro)** — projeto pessoal em TypeScript.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andersonleoni/)
-[![E-mail](https://img.shields.io/badge/Email-720e9e?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:andersonleoni1@yahoo.com.br)
+### Fora das telas
+
+Triatlo aos 40, fotografia, livros e a tentativa diária de organizar o tempo. Documento a jornada no Instagram: [@anderson.leoni](https://www.instagram.com/anderson.leoni/).
+
+### Como me encontrar
+
+[![Instagram](https://img.shields.io/badge/Instagram-%40anderson.leoni-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/anderson.leoni/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Anderson%20Leoni-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/andersonleoni/)
+[![E-mail](https://img.shields.io/badge/E--mail-andersonleoni1-720e9e?style=for-the-badge&logo=yahoo&logoColor=white)](mailto:andersonleoni1@yahoo.com.br)
+
+<sub>Perfil feito de quadradinhos de contribuição: nome, foto e seções são SVG animado, sem hospedagem externa. Funciona no tema claro e no escuro.</sub>
